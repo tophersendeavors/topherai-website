@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Topher — It doesn't just answer. It knows how you feel.</title>
+<meta name="description" content="Topher is an AI phone agent with an Emotional Brain. Every AI can answer your phone. Topher takes care of your callers." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Quicksand:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<link rel="icon" type="image/svg+xml" href="assets/topher-heart.svg" />
+
+<link rel="stylesheet" href="topher.css" />
+<link rel="canonical" href="https://topherai.com/" />
+
+<!-- Robots: allow indexing -->
+<meta name="robots" content="index, follow" />
+
+<!-- ===== Open Graph (Facebook, LinkedIn, iMessage, most link previews) ===== -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Topher AI" />
+<meta property="og:title" content="Topher AI — The AI receptionist with a heart" />
+<meta property="og:description" content="Topher answers your phone 24/7 and actually understands how each caller feels — reading emotion in real time and responding the way your best person would. Every AI can answer your phone. Topher takes care of your callers." />
+<meta property="og:url" content="https://topherai.com/" />
+<meta property="og:image" content="https://topherai.com/assets/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Topher AI — the AI receptionist with a heart" />
+
+<!-- ===== Twitter / X card ===== -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Topher AI — The AI receptionist with a heart" />
+<meta name="twitter:description" content="An AI phone agent that reads how each caller feels and responds the way a skilled human would. Answers 24/7. Never sounds robotic." />
+<meta name="twitter:image" content="https://topherai.com/assets/og-image.png" />
+
+<!-- ===== Structured data: local service business (helps Google understand you) ===== -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Topher AI",
+  "description": "AI phone receptionist that reads caller emotion in real time and responds with human-level care. Answers calls 24/7, books appointments, and never sounds robotic.",
+  "url": "https://topherai.com/",
+  "telephone": "+1-213-898-6724",
+  "email": "hello@topherai.com",
+  "serviceType": "AI phone answering and virtual receptionist service",
+  "areaServed": "US",
+  "audience": {
+    "@type": "Audience",
+    "audienceType": "Med spas, clinics, law firms, and service businesses"
+  },
+  "provider": {
+    "@type": "Organization",
+    "name": "Topher AI",
+    "url": "https://topherai.com/",
+    "email": "hello@topherai.com",
+    "logo": "https://topherai.com/assets/topher-heart.svg"
+  }
+}
+</script>
+</head>
+<body>
+
+<!-- The Emotional Field — the page literally senses and adapts -->
+<div class="field" aria-hidden="true">
+  <div class="field__blob field__blob--a"></div>
+  <div class="field__blob field__blob--b"></div>
+  <div class="field__blob field__blob--c"></div>
+  <div class="field__veil"></div>
+  <div class="field__grain"></div>
+</div>
+
+<div class="shell">
+
+  <!-- Nav -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a class="brand" href="#top"><span class="brand__mark"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 87 C22 66 7 50 7 30 C7 16.5 17 7.5 29 7.5 C39.5 7.5 46.5 14.5 50 22 C53.5 14.5 60.5 7.5 71 7.5 C83 7.5 93 16.5 93 30 C93 50 78 66 50 87 Z" fill="#E8826B"/><path d="M18 47 L35 47 L40 35 L47.5 59 L53.5 39 L57.5 47 L82 47" fill="none" stroke="#F3E9DD" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Topher<span class="brand__ai">&nbsp;AI</span></a>
+      <a class="nav__cta" href="tel:+12138986724"><span class="dot"></span>Call the live demo</a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Hero -->
+    <section class="hero" data-screen-label="Hero">
+      <div class="brain" id="brain" aria-hidden="true">
+        <div class="brain__img"></div>
+        <div class="brain__tint"></div>
+        <div class="brain__glow"></div>
+        <canvas id="brainCanvas"></canvas>
+        <div class="brain__scrim"></div>
+      </div>
+      <div class="wrap">
+        <div class="hero__head">
+          <span class="eyebrow">The Emotional Brain · for the phone</span>
+          <h1>It doesn't just answer.<br />It knows <span class="em">how you feel</span>.</h1>
+          <p class="hero__sub">Topher is an AI phone agent that reads how each caller feels and responds the way a skilled human would. It always says it's AI — the goal is <strong>skill, not deception</strong>.</p>
+          <div class="hero__proof"><span class="dot"></span>Now answering after-hours calls for med&nbsp;spas, clinics &amp; law&nbsp;firms.</div>        </div>
+
+        <!-- The signature: Watch it think -->
+        <div class="console" id="console" data-screen-label="Watch it think console">
+          <div class="console__bar">
+            <span class="console__live"><span class="pip"></span>Watch it think · live</span>
+            <div class="tabs" id="tabs" role="tablist" aria-label="Call scenarios"></div>
+          </div>
+          <div class="console__body">
+            <div class="console__call">
+              <div class="panel-label"><span>The call</span><span>audio · transcribed</span></div>
+              <div class="turns" id="turns"></div>
+            </div>
+            <div class="console__brain">
+              <div class="panel-label"><span>The brain, thinking</span><span>emotional · trace</span></div>
+              <div class="trace" id="trace"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- The shift -->
+    <section class="shift" data-emotion="care">
+      <div class="wrap reveal">
+        <p>Every AI can <span class="strike">answer your phone</span>. Topher <span class="em">takes care of your callers</span>.</p>
+      </div>
+    </section>
+
+    <!-- Three pillars -->
+    <section class="section" data-emotion="calm">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <span class="eyebrow">What it does between the lines</span>
+          <h2>It remembers everyone, and it tells you who needs you.</h2>
+        </div>
+        <div class="pillars">
+          <article class="pillar reveal d1" style="--tint: var(--grief)">
+            <div class="pillar__icon"></div>
+            <h3>Never forgets a <em>caller</em></h3>
+            <p>Every call is remembered forever. The next time Sally rings, Topher already knows her name, her history, and where you left off — no starting over.</p>
+            <div class="pillar__tag">Memory that persists</div>
+          </article>
+          <article class="pillar reveal d2" style="--tint: var(--warm)">
+            <div class="pillar__icon"></div>
+            <h3>Tells you where to spend your <em>warmth</em></h3>
+            <p>Topher flags the callers who need a personal follow-up — the anxious new patient, the loyal client having a hard week — so your attention lands where it matters.</p>
+            <div class="pillar__tag">Care, prioritized</div>
+          </article>
+          <article class="pillar reveal d3" style="--tint: var(--anger)">
+            <div class="pillar__icon"></div>
+            <h3>Catches the upset call before the bad <em>review</em></h3>
+            <p>When an everyday caller is frustrated, Topher steadies the conversation in the moment and flags it for you right away — so you hear about the hard call from Topher, not from a one-star review.</p>
+            <div class="pillar__tag">Reputation, protected</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- The Morning Care Brief -->
+    <section class="section" data-emotion="warm">
+      <div class="wrap">
+        <div class="brief">
+          <div class="brief__copy reveal">
+            <span class="eyebrow">Every morning, in your inbox</span>
+            <h2>Wake up to a <span class="em">care list</span>, not a call log.</h2>
+            <p>A plain list of who called overnight, how they felt, and the one or two people worth a personal word from you today.</p>
+            <ul class="brief__list">
+              <li><span class="tick">→</span><span>Sorted by who needs warmth, not by time stamp.</span></li>
+              <li><span class="tick">→</span><span>Each caller carries the emotion Topher heard.</span></li>
+              <li><span class="tick">→</span><span>Every call is auditable — read the full trace anytime.</span></li>
+            </ul>
+          </div>
+          <div class="brief__phone reveal d1">
+            <div class="phone">
+              <div class="phone__screen">
+                <div class="phone__notch"></div>
+                <div class="phone__top">
+                  <div class="phone__date">Thursday · 7:14 AM</div>
+                  <div class="phone__title">Your <em>care list</em></div>
+                  <div class="phone__meta">11 calls overnight · 3 need a personal word</div>
+                </div>
+                <div class="care-list">
+                  <div class="care-card" style="--ce: var(--anger)">
+                    <span class="care-card__dot"></span>
+                    <div>
+                      <div class="care-card__name">Tom B.<span>angry</span></div>
+                      <div class="care-card__why">Third call about billing. Topher resolved it — a quick check-in would close the loop.</div>
+                    </div>
+                  </div>
+                  <div class="care-card" style="--ce: var(--grief)">
+                    <span class="care-card__dot"></span>
+                    <div>
+                      <div class="care-card__name">Ruth M.<span>grieving</span></div>
+                      <div class="care-card__why">Cancelled her late husband's appointments. Handled with care — no callback needed.</div>
+                    </div>
+                  </div>
+                  <div class="care-card" style="--ce: var(--warm)">
+                    <span class="care-card__dot"></span>
+                    <div>
+                      <div class="care-card__name">Maria L.<span>anxious</span></div>
+                      <div class="care-card__why">Nervous about tomorrow's consult. A reassuring text from you would mean a lot.</div>
+                    </div>
+                  </div>
+                  <div class="care-card" style="--ce: var(--care)">
+                    <span class="care-card__dot"></span>
+                    <div>
+                      <div class="care-card__name">8 more<span>routine</span></div>
+                      <div class="care-card__why">Booked, confirmed, and closed. Nothing needs you.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guarantees -->
+    <section class="section guarantees" data-emotion="grief">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <span class="eyebrow">Trust is the brand</span>
+          <h2>The promises that don't change with the plan.</h2>
+        </div>
+      </div>
+      <div class="guard-grid reveal d1">
+        <div class="guard">
+          <div class="guard__n">01</div>
+          <h3>Crisis protection in every plan</h3>
+          <p>A caller in genuine distress is a person, not a missed sale. Topher hands the call to a human — guaranteed, on every tier. This is separate from everyday upset; real crisis always reaches a person.</p>
+        </div>
+        <div class="guard">
+          <div class="guard__n">02</div>
+          <h3>Never claims to be human</h3>
+          <p>Topher identifies as AI on every call. The aim is human-level skill, never human-passing deception.</p>
+        </div>
+        <div class="guard">
+          <div class="guard__n">03</div>
+          <h3>Never sells to someone in distress</h3>
+          <p>When a caller is grieving or overwhelmed, Topher helps and steps back. It will not push an upsell on a hard day.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section" data-emotion="calm">
+      <div class="wrap">
+        <div class="section__head reveal" style="max-width:600px">
+          <span class="eyebrow">Pricing</span>
+          <h2>Pick the depth of care your callers deserve.</h2>
+          <p>Caller memory, emotion detection, and crisis safety are included in <strong>every</strong> plan. The tiers add how much Topher does with what it remembers.</p>
+        </div>
+        <div class="tiers">
+          <div class="tier reveal d1">
+            <div class="tier__name">Essential</div>
+            <div class="tier__price">$397<sub>/mo</sub></div>
+            <div class="tier__line">Answers every call, books, and remembers — with crisis safety built in.</div>
+            <ul class="tier__feats">
+              <li><span class="tick">✓</span>24/7 answering &amp; booking</li>
+              <li><span class="tick">✓</span>Caller memory that never forgets</li>
+              <li><span class="tick">✓</span>Emotion detection on every call</li>
+              <li><span class="tick">✓</span>Crisis escalation to a human</li>
+            </ul>
+            <a class="tier__btn" href="tel:+12138986724">Hear it on the demo line</a>
+          </div>
+          <div class="tier tier--feat reveal d2">
+            <div class="tier__flag">Most chosen</div>
+            <div class="tier__name">Growth</div>
+            <div class="tier__price">$697<sub>/mo</sub></div>
+            <div class="tier__line">Adds the Morning Care Brief and the follow-up flags that grow relationships.</div>
+            <ul class="tier__feats">
+              <li><span class="tick">✓</span>Everything in Essential, plus:</li>
+              <li><span class="tick">✓</span>The Morning Care Brief</li>
+              <li><span class="tick">✓</span>Personal follow-up flags</li>
+              <li><span class="tick">✓</span>Upset-caller recovery alerts</li>
+            </ul>
+            <a class="tier__btn" href="tel:+12138986724">Hear it on the demo line</a>
+          </div>
+          <div class="tier reveal d3">
+            <div class="tier__name">Topher Care</div>
+            <div class="tier__price">$1,097<sub>/mo</sub></div>
+            <div class="tier__line">For practices where every caller relationship is the business.</div>
+            <ul class="tier__feats">
+              <li><span class="tick">✓</span>Everything in Growth, plus:</li>
+              <li><span class="tick">✓</span>Bilingual care, English &amp; Spanish</li>
+              <li><span class="tick">✓</span>Custom voice &amp; tone</li>
+              <li><span class="tick">✓</span>Full call audits on demand</li>
+            </ul>
+            <a class="tier__btn" href="tel:+12138986724">Hear it on the demo line</a>
+          </div>
+        </div>
+        <div class="tiers__anchor reveal">
+          <p>One saved client pays for a year of the difference.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final" data-emotion="care">
+      <div class="wrap reveal">
+        <h2>Answered in 2 seconds. Remembered <span class="em">forever</span>.</h2>
+        <div class="final__dial">
+          <a class="dial" href="tel:+12138986724">
+            <span class="dial__ic" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </span>
+            <span class="dial__no">+1 (213) 898-6724</span>
+          </a>
+          <span class="dial__sub">Call it now — you'll hear the brain at work</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__top">
+        <div class="footer__brand"><span class="brand__mark"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 87 C22 66 7 50 7 30 C7 16.5 17 7.5 29 7.5 C39.5 7.5 46.5 14.5 50 22 C53.5 14.5 60.5 7.5 71 7.5 C83 7.5 93 16.5 93 30 C93 50 78 66 50 87 Z" fill="#E8826B"/><path d="M18 47 L35 47 L40 35 L47.5 59 L53.5 39 L57.5 47 L82 47" fill="none" stroke="#F3E9DD" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Topher<span class="brand__ai">&nbsp;AI</span></div>
+        <div class="footer__honesty">
+          <div class="honest">Topher always identifies itself as AI. It is built for human-level skill, never to pass as human.</div>
+          <div class="honest">The crisis feature is augmentative — it routes urgent calls to a person. It is not a substitute for emergency services.</div>
+          <div class="honest">Topher never uses emotional manipulation to sell, and will not pressure a caller in distress. Every call is auditable.</div>
+        </div>
+      </div>
+      <div class="footer__base">
+        <span>© 2026 Topher AI</span>
+        <span>Every AI can answer your phone. Topher takes care of your callers.</span>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<!-- Sticky mobile conversion — the phone number is the whole game -->
+<a class="mobile-call" href="tel:+12138986724">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+  Call the live demo
+</a>
+
+<script src="topher-brain.js"></script>
+<script src="topher.js"></script>
+</body>
+</html>
